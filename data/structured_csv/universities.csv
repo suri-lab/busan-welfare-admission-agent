@@ -1,0 +1,4 @@
+university_id,university_name,region,school_type,admission_url
+PNU,부산대학교,부산광역시,국립 4년제 대학,http://go.pusan.ac.kr
+DAU,동아대학교,부산광역시,사립 4년제 대학,https://ent.donga.ac.kr
+PKU,부경대학교,부산광역시,국립 4년제 대학,https://ipsi.pknu.ac.kr

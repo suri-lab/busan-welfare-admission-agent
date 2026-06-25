@@ -1,0 +1,7 @@
+fastapi==0.115.12
+uvicorn[standard]==0.34.3
+pydantic==2.11.5
+openai==1.84.0
+chromadb==1.5.9
+tavily-python==0.7.5
+python-dotenv==1.1.0
